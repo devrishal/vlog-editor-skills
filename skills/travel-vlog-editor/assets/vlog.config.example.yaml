@@ -1,0 +1,53 @@
+# vlog.config.yaml — copy this file to your project root as `vlog.config.yaml`
+# and replace every <PLACEHOLDER>. The skill refuses to start while placeholders remain.
+# {N} is replaced with the episode number.
+
+creator:
+  name: <CREATOR_NAME>            # how the editor refers to you
+co_creators:                      # people who regularly appear or film (optional)
+  - name: <CO_CREATOR_NAME>
+
+series:
+  name: <SERIES_NAME>             # e.g. "<COUNTRY> Trip"
+  episode_unit: day               # day | location | part
+  theme_track: <SERIES_THEME_TRACK>   # licence-safe track used for openings, maps, next-episode tease
+  look: <SERIES_LOOK>             # e.g. "cool teal shadows, warm skin, muted greens, soft roll-off"
+  leitmotifs:                     # recurring musical/sound motifs (optional)
+    - <MOTIF_NAME>: <WHEN_TO_USE>
+  signature_sounds:               # same whoosh/glitch/coin/laugh family across episodes
+    whoosh: <SFX_FILE>
+    callout_glitch: <SFX_FILE>
+    coin: <SFX_FILE>
+
+languages:
+  spoken: [<LANGUAGE_1>, <LANGUAGE_2>]
+  subtitles: [<SUBTITLE_LANGUAGE>]   # e.g. [en]
+
+footage:                          # one entry per source; delete the ones you don't use
+  main_phone: <RAW_FOOTAGE_DIR>/main_phone/ep{N}
+  second_phone: <RAW_FOOTAGE_DIR>/second_phone/ep{N}
+  camera: <RAW_FOOTAGE_DIR>/camera/ep{N}
+  drone: <DRONE_FOOTAGE_DIR>/ep{N}
+  hdr_phone_footage: true         # Rec.2100 ST2084 phone clips -> colour-managed HDR pipeline
+
+working_dir: <WORKING_DIR>        # transcripts, agent outputs, generated assets
+export_dir: <EXPORT_DIR>          # final renders, subtitles, Shorts
+proxy_dir: <PROXY_DIR>
+lut_dir: <LUT_DIR>
+sfx_library: <SFX_LIBRARY_DIR>    # see references/score-and-sound.md for suggested category folders
+music_dirs:
+  - <MUSIC_DIR>
+
+edit:
+  episode_length_minutes: [12, 15]
+  max_dialogue_speed: 1.05
+  memes_allowed: false            # true allows short meme clips/sounds in the claim-risk folder
+  export_name: "<SERIES_NAME>_Ep{N}_Final"
+
+voice_over:                       # optional AI narration
+  tool: <VOICE_TOOL>              # e.g. a TTS / voice-clone service you are licensed to use
+  voices:
+    default: <VOICE_NAME>
+
+hardware:
+  low_power_gpu: true             # turns on the performance rules (proxies, NR off while editing)

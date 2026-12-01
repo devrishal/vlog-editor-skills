@@ -1,0 +1,6 @@
+dist/
+*.zip
+.DS_Store
+__pycache__/
+vlog.config.yaml
+!examples/**/vlog.config.yaml

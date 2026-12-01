@@ -1,0 +1,23 @@
+{
+  "name": "vlog-editor-skills",
+  "owner": {
+    "name": "vlog-editor-skills contributors"
+  },
+  "metadata": {
+    "description": "Agent skills for story-first vlog post-production in DaVinci Resolve.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "travel-vlog-editor",
+      "description": "Story-first post-production for travel and daily-life vlogs in DaVinci Resolve: beat sheets, dialogue-safe cuts, layered score, sound design, grading, captions and Shorts.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "keywords": ["video-editing", "davinci-resolve", "vlog", "youtube", "sound-design"],
+      "category": "media",
+      "skills": ["./skills/travel-vlog-editor"]
+    }
+  ]
+}

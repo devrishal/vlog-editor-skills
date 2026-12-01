@@ -1,0 +1,55 @@
+# Worked example: a multi-day Iceland road-trip series.
+# Personal details are placeholders — replace them with your own.
+
+creator:
+  name: <CREATOR_NAME>
+co_creators:
+  - name: <CO_CREATOR_NAME>
+
+series:
+  name: Iceland Trip
+  episode_unit: day
+  theme_track: <SERIES_THEME_TRACK>       # an epic, licence-safe cinematic track
+  look: >-
+    cool teal shadows, warm natural skin, muted greens,
+    slightly lifted blacks, soft highlight roll-off, 2383-style print at ~40%
+  leitmotifs:
+    - aurora_memory: aurora sightings, flashbacks, "missed aurora" sad beats
+    - love_theme: heartfelt moments between the travellers
+    - comedy_family: one laugh family + one sting family for the whole series
+  signature_sounds:
+    whoosh: <SFX_FILE>
+    callout_glitch: <SFX_FILE>
+    coin: <SFX_FILE>
+
+languages:
+  spoken: [<LANGUAGE_1>, English]
+  subtitles: [en]
+
+footage:
+  main_phone: <RAW_FOOTAGE_DIR>/main_phone/day{N}
+  second_phone: <RAW_FOOTAGE_DIR>/second_phone/day{N}
+  drone: <DRONE_FOOTAGE_DIR>/day-{N}
+  hdr_phone_footage: true
+
+working_dir: <WORKING_DIR>
+export_dir: <EXPORT_DIR>
+proxy_dir: <PROXY_DIR>
+lut_dir: <LUT_DIR>
+sfx_library: <SFX_LIBRARY_DIR>
+music_dirs:
+  - <MUSIC_DIR>
+
+edit:
+  episode_length_minutes: [12, 15]
+  max_dialogue_speed: 1.05
+  memes_allowed: true
+  export_name: "Iceland_Day{N}_Final"
+
+voice_over:
+  tool: <VOICE_TOOL>
+  voices:
+    default: <VOICE_NAME>
+
+hardware:
+  low_power_gpu: true
